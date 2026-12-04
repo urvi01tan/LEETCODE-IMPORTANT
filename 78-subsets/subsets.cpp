@@ -12,7 +12,7 @@ void ways(int index,vector<int>&nums,vector<int>ans,vector<vector<int>>&result)
     //takeeeeee
     ans.push_back(nums[index]);
     ways(index+1,nums,ans,result);
-    ans.pop_back();
+   // ans.pop_back();
     return ;
 }
     vector<vector<int>> subsets(vector<int>& nums) {
