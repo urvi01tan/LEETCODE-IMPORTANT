@@ -6,11 +6,11 @@ public:
         int nos=1<<nums.size();
         for(int number=0;number<nos;number++)
         {vector<int>ans;
-            for(int i=0;i<nums.size();i++)
+            for(int pos=0;pos<nums.size();pos++)
             {
-                if(number&(1<<i))
+                if(number&(1<<pos))
                 {
-ans.push_back(nums[i]);
+ans.push_back(nums[pos]);
                 }
             }
             result.push_back(ans);
