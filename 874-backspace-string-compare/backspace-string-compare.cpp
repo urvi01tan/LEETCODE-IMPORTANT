@@ -37,7 +37,6 @@ while(!st2.empty())
     s2=s2+st2.top();
     st2.pop();
 }
-cout<<s1<<" "<<s2;
 return s1==s2;
     }
 };
