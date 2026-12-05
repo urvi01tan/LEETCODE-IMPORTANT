@@ -20,8 +20,7 @@ public:
             st.pop();
 
             for(auto open:vec)
-            {st.push(open);
-            cout<<open<<" ";}
+            {st.push(open);}
            }
            else
            {
