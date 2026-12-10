@@ -141,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/0032-longest-valid-parentheses) |
 | [0076-minimum-window-substring](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/0076-minimum-window-substring) |
+| [0214-shortest-palindrome](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/0214-shortest-palindrome) |
 | [0290-word-pattern](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/0290-word-pattern) |
 | [0392-is-subsequence](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/0443-string-compression) |
@@ -677,5 +678,26 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String Matching
 |  |
 | ------- |
+| [0214-shortest-palindrome](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/0214-shortest-palindrome) |
 | [1408-string-matching-in-an-array](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/1408-string-matching-in-an-array) |
+## Rolling Hash
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/0214-shortest-palindrome) |
+## Hash Function
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/0214-shortest-palindrome) |
+## Manacher
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/0214-shortest-palindrome) |
+## Z Algorithm
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/0214-shortest-palindrome) |
+## Knuth–Morris–Pratt Algorithm
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/0214-shortest-palindrome) |
 <!---LeetCode Topics End-->
