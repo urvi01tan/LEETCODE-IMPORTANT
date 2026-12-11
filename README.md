@@ -139,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0012-integer-to-roman](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/0012-integer-to-roman) |
 | [0022-generate-parentheses](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/0022-generate-parentheses) |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0032-longest-valid-parentheses](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/0032-longest-valid-parentheses) |
 | [0076-minimum-window-substring](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/0076-minimum-window-substring) |
 | [0214-shortest-palindrome](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/0214-shortest-palindrome) |
@@ -210,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/0011-container-with-most-water) |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0031-next-permutation](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/0031-next-permutation) |
 | [0287-find-the-duplicate-number](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/0287-find-the-duplicate-number) |
 | [0392-is-subsequence](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/0392-is-subsequence) |
@@ -678,6 +680,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String Matching
 |  |
 | ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0214-shortest-palindrome](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/0214-shortest-palindrome) |
 | [1408-string-matching-in-an-array](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/1408-string-matching-in-an-array) |
 ## Rolling Hash
@@ -695,9 +698,15 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Z Algorithm
 |  |
 | ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0214-shortest-palindrome](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/0214-shortest-palindrome) |
 ## Knuth–Morris–Pratt Algorithm
 |  |
 | ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0214-shortest-palindrome](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/0214-shortest-palindrome) |
+## Boyer–Moore String-Search Algorithm
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 <!---LeetCode Topics End-->
