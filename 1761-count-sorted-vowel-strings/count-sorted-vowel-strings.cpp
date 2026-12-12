@@ -1,6 +1,7 @@
 class Solution {
 public:
 int ans=0;
+//RECURSIONNNNNN
 int ways(int index,vector<char>&vowels,int len,int n)
 {
     if(len==n)return 1;
