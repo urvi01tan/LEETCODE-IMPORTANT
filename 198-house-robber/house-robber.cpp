@@ -11,6 +11,13 @@ int ways(int index,vector<int>&nums,vector<int>&dp)
 }
     int rob(vector<int>& nums) {
         vector<int>dp(nums.size()+1,-1);
-        return ways(0,nums,dp);
+      //  return ways(0,nums,dp);
+        //TABULARRRRRR
+        vector<int>table(nums.size()+2,0);
+        for(int i=nums.size()-1;i>=0;i--)
+        {
+        table[i]=max(nums[i]+table[i+2],table[i+1]);
+        }
+        return table[0];
     }
 };
