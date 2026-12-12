@@ -128,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3701-compute-alternating-sum](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3701-compute-alternating-sum) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3718-smallest-missing-multiple-of-k) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3875-construct-uniform-parity-array-i](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3903-smallest-stable-index-i](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3903-smallest-stable-index-i) |
@@ -294,6 +295,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3169-count-days-without-meetings](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3169-count-days-without-meetings) |
 | [3467-transform-array-by-parity](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3467-transform-array-by-parity) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Greedy
 |  |
 | ------- |
@@ -318,6 +320,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Counting
 |  |
 | ------- |
@@ -406,6 +409,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3516-find-closest-person](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3516-find-closest-person) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3765-complete-prime-number](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3765-complete-prime-number) |
 | [3783-mirror-distance-of-an-integer](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3783-mirror-distance-of-an-integer) |
 | [3870-count-commas-in-range](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3870-count-commas-in-range) |
