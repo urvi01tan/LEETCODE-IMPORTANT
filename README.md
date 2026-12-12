@@ -413,6 +413,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3765-complete-prime-number](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3765-complete-prime-number) |
 | [3783-mirror-distance-of-an-integer](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3783-mirror-distance-of-an-integer) |
+| [3857-minimum-cost-to-split-into-ones](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3857-minimum-cost-to-split-into-ones) |
 | [3870-count-commas-in-range](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3870-count-commas-in-range) |
 | [3875-construct-uniform-parity-array-i](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3876-construct-uniform-parity-array-ii) |
@@ -469,6 +470,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2547-minimum-cost-to-split-an-array](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/2547-minimum-cost-to-split-an-array) |
 | [2787-ways-to-express-an-integer-as-sum-of-powers](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/2787-ways-to-express-an-integer-as-sum-of-powers) |
 | [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
+| [3857-minimum-cost-to-split-into-ones](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3857-minimum-cost-to-split-into-ones) |
 ## Backtracking
 |  |
 | ------- |
