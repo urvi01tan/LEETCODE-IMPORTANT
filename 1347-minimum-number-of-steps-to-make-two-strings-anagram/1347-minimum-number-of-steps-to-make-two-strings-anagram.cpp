@@ -1,19 +1,19 @@
 class Solution {
 public:
     int minSteps(string s, string t) {
-        unordered_map<char,int> mp;
+        int freq[26] = {0};
 
         for(char c : s)
-            mp[c]++;
+            freq[c - 'a']++;
 
         for(char c : t)
-            mp[c]--;
+            freq[c - 'a']--;
 
         int ans = 0;
 
-        for(auto it : mp) {
-            if(it.second > 0)
-                ans += it.second;
+        for(int i = 0; i < 26; i++) {
+            if(freq[i] > 0)
+                ans += freq[i];
         }
 
         return ans;
