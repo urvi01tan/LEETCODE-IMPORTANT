@@ -401,6 +401,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0836-rectangle-overlap](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/0836-rectangle-overlap) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [1175-prime-arrangements](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/1175-prime-arrangements) |
+| [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1512-number-of-good-pairs](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/1512-number-of-good-pairs) |
 | [1641-count-sorted-vowel-strings](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/1641-count-sorted-vowel-strings) |
