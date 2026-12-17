@@ -244,6 +244,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0844-backspace-string-compare](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/0844-backspace-string-compare) |
 | [0923-3sum-with-multiplicity](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/0923-3sum-with-multiplicity) |
 | [2000-reverse-prefix-of-word](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/2000-reverse-prefix-of-word) |
+| [2130-maximum-twin-sum-of-a-linked-list](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 | [3794-reverse-string-prefix](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3794-reverse-string-prefix) |
@@ -553,6 +554,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1653-minimum-deletions-to-make-string-balanced](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/1653-minimum-deletions-to-make-string-balanced) |
 | [2000-reverse-prefix-of-word](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/2000-reverse-prefix-of-word) |
 | [2104-sum-of-subarray-ranges](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/2104-sum-of-subarray-ranges) |
+| [2130-maximum-twin-sum-of-a-linked-list](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [2211-count-collisions-on-a-road](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/2211-count-collisions-on-a-road) |
 | [2216-minimum-deletions-to-make-array-beautiful](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/2216-minimum-deletions-to-make-array-beautiful) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -658,6 +660,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
+| [2130-maximum-twin-sum-of-a-linked-list](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Memoization
 |  |
 | ------- |
