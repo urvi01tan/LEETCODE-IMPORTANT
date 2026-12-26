@@ -143,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3701-compute-alternating-sum](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3701-compute-alternating-sum) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3759-count-elements-with-at-least-k-greater-values](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3759-count-elements-with-at-least-k-greater-values) |
 | [3842-toggle-light-bulbs](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3875-construct-uniform-parity-array-i) |
@@ -335,6 +336,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3169-count-days-without-meetings](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3169-count-days-without-meetings) |
 | [3467-transform-array-by-parity](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3467-transform-array-by-parity) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3759-count-elements-with-at-least-k-greater-values](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3759-count-elements-with-at-least-k-greater-values) |
 | [3842-toggle-light-bulbs](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Greedy
@@ -404,6 +406,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2055-plates-between-candles](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/2055-plates-between-candles) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
+| [3759-count-elements-with-at-least-k-greater-values](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3759-count-elements-with-at-least-k-greater-values) |
 ## Interactive
 |  |
 | ------- |
@@ -591,6 +594,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0190-reverse-bits](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/0191-number-of-1-bits) |
 | [0912-sort-an-array](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/0912-sort-an-array) |
+| [3759-count-elements-with-at-least-k-greater-values](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3759-count-elements-with-at-least-k-greater-values) |
 ## Number Theory
 |  |
 | ------- |
@@ -801,4 +805,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1122-relative-sort-array](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/1122-relative-sort-array) |
+## Quickselect
+|  |
+| ------- |
+| [3759-count-elements-with-at-least-k-greater-values](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3759-count-elements-with-at-least-k-greater-values) |
 <!---LeetCode Topics End-->
