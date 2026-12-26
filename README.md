@@ -143,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3701-compute-alternating-sum](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3701-compute-alternating-sum) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3876-construct-uniform-parity-array-ii) |
@@ -230,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3498-reverse-degree-of-a-string](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3701-compute-alternating-sum](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3701-compute-alternating-sum) |
+| [3842-toggle-light-bulbs](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3925-concatenate-array-with-reverse](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3925-concatenate-array-with-reverse) |
 | [4020-elevator-requests-i](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/4020-elevator-requests-i) |
@@ -303,6 +305,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3591-check-if-any-element-has-prime-frequency) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3760-maximum-substrings-with-distinct-start) |
+| [3842-toggle-light-bulbs](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3842-toggle-light-bulbs) |
 | [3941-password-strength](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3941-password-strength) |
 | [3945-digit-frequency-score](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3945-digit-frequency-score) |
 ## Sorting
@@ -332,6 +335,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3169-count-days-without-meetings](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3169-count-days-without-meetings) |
 | [3467-transform-array-by-parity](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3467-transform-array-by-parity) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Greedy
 |  |
