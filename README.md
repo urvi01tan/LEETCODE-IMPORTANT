@@ -140,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
 | [3285-find-indices-of-stable-mountains](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3285-find-indices-of-stable-mountains) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
+| [3446-sort-matrix-by-diagonals](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3446-sort-matrix-by-diagonals) |
 | [3467-transform-array-by-parity](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3467-transform-array-by-parity) |
 | [3483-unique-3-digit-even-numbers](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3483-unique-3-digit-even-numbers) |
 | [3502-minimum-cost-to-reach-every-position](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3502-minimum-cost-to-reach-every-position) |
@@ -351,6 +352,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3169-count-days-without-meetings](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3169-count-days-without-meetings) |
+| [3446-sort-matrix-by-diagonals](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3446-sort-matrix-by-diagonals) |
 | [3467-transform-array-by-parity](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3467-transform-array-by-parity) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3759-count-elements-with-at-least-k-greater-values](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3759-count-elements-with-at-least-k-greater-values) |
@@ -512,6 +514,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2435-paths-in-matrix-whose-sum-is-divisible-by-k](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/2435-paths-in-matrix-whose-sum-is-divisible-by-k) |
 | [2500-delete-greatest-value-in-each-row](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/2500-delete-greatest-value-in-each-row) |
 | [2614-prime-in-diagonal](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/2614-prime-in-diagonal) |
+| [3446-sort-matrix-by-diagonals](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3446-sort-matrix-by-diagonals) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
