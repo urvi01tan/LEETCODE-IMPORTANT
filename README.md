@@ -135,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 | [3169-count-days-without-meetings](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3169-count-days-without-meetings) |
+| [3179-find-the-n-th-value-after-k-seconds](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3179-find-the-n-th-value-after-k-seconds) |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
 | [3285-find-indices-of-stable-mountains](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3285-find-indices-of-stable-mountains) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
@@ -235,6 +236,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2295-replace-elements-in-an-array](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/2295-replace-elements-in-an-array) |
 | [2500-delete-greatest-value-in-each-row](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/2500-delete-greatest-value-in-each-row) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3069-distribute-elements-into-two-arrays-i) |
+| [3179-find-the-n-th-value-after-k-seconds](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3179-find-the-n-th-value-after-k-seconds) |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
 | [3498-reverse-degree-of-a-string](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -439,6 +441,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2270-number-of-ways-to-split-array](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/2270-number-of-ways-to-split-array) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [2574-left-and-right-sum-differences](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/2574-left-and-right-sum-differences) |
+| [3179-find-the-n-th-value-after-k-seconds](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3179-find-the-n-th-value-after-k-seconds) |
 | [3903-smallest-stable-index-i](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3904-smallest-stable-index-ii) |
 ## Math
@@ -478,6 +481,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2769-find-the-maximum-achievable-number](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/2769-find-the-maximum-achievable-number) |
 | [2843-count-symmetric-integers](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/2843-count-symmetric-integers) |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/2894-divisible-and-non-divisible-sums-difference) |
+| [3179-find-the-n-th-value-after-k-seconds](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3179-find-the-n-th-value-after-k-seconds) |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
@@ -764,6 +768,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1641-count-sorted-vowel-strings](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/1641-count-sorted-vowel-strings) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/2221-find-triangular-sum-of-an-array) |
+| [3179-find-the-n-th-value-after-k-seconds](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3179-find-the-n-th-value-after-k-seconds) |
 ## Prime Factorization
 |  |
 | ------- |
