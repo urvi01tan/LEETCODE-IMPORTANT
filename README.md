@@ -133,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2789-largest-element-in-an-array-after-merge-operations](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/2789-largest-element-in-an-array-after-merge-operations) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [2873-maximum-value-of-an-ordered-triplet-i](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/2873-maximum-value-of-an-ordered-triplet-i) |
+| [2908-minimum-sum-of-mountain-triplets-i](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/2908-minimum-sum-of-mountain-triplets-i) |
 | [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
 | [2942-find-words-containing-character](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/2942-find-words-containing-character) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
