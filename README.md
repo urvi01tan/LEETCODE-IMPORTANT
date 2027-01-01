@@ -132,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2614-prime-in-diagonal](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/2614-prime-in-diagonal) |
 | [2789-largest-element-in-an-array-after-merge-operations](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/2789-largest-element-in-an-array-after-merge-operations) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
+| [2873-maximum-value-of-an-ordered-triplet-i](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/2873-maximum-value-of-an-ordered-triplet-i) |
 | [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
 | [2942-find-words-containing-character](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/2942-find-words-containing-character) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
@@ -459,6 +460,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2270-number-of-ways-to-split-array](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/2270-number-of-ways-to-split-array) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [2574-left-and-right-sum-differences](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/2574-left-and-right-sum-differences) |
+| [2873-maximum-value-of-an-ordered-triplet-i](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/2873-maximum-value-of-an-ordered-triplet-i) |
 | [3179-find-the-n-th-value-after-k-seconds](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3179-find-the-n-th-value-after-k-seconds) |
 | [3903-smallest-stable-index-i](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/urvi01tan/LEETCODE-IMPORTANT/tree/master/3904-smallest-stable-index-ii) |
